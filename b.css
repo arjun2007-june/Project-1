@@ -1,0 +1,56 @@
+/* Simple stylesheet for your page */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2b2d42 0%, #8d99ae 100%);
+  color: #edf2f4;
+  min-height: 100vh;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 3rem;
+  letter-spacing: 0.08em;
+}
+
+p {
+  max-width: 720px;
+  margin: 1.5rem auto;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  padding: 0 1rem;
+}
+
+.container {
+  width: min(92%, 980px);
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.button {
+  display: inline-block;
+  margin: 1.5rem auto;
+  padding: 0.95rem 1.5rem;
+  background: #ef233c;
+  color: #edf2f4;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  background: #d90429;
+}
